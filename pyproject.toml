@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "flowlens"
 version = "1.0.0"
 description = "Agent Observability Platform — Chrome DevTools for LLM Agents"
 readme = "README.md"
-license = {text = "MIT"}
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
     {name = "Vector Robotics", email = "williamxiebigjj@gmail.com"},
@@ -16,7 +17,6 @@ keywords = ["llm", "agent", "observability", "tracing", "debugging", "openteleme
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",

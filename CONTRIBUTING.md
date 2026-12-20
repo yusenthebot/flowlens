@@ -486,4 +486,4 @@ Please be respectful and constructive in all interactions. We're building this t
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the MIT License.
+By contributing, you agree that your contributions will be licensed under [MITNC-1.0](LICENSE).

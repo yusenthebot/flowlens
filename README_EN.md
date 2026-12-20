@@ -13,7 +13,7 @@
   <a href="https://pypi.org/project/flowlens/"><img src="https://img.shields.io/pypi/v/flowlens.svg" alt="PyPI version"></a>
   <a href="https://github.com/yusenthebot/flowlens/actions"><img src="https://img.shields.io/github/actions/workflow/status/yusenthebot/flowlens/ci.yml?branch=main&label=tests" alt="Tests"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python 3.10+"></a>
-  <a href="https://github.com/yusenthebot/flowlens/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="https://github.com/yusenthebot/flowlens/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="https://opentelemetry.io/"><img src="https://img.shields.io/badge/OpenTelemetry-compatible-blueviolet.svg" alt="OTEL Compatible"></a>
 </p>
 
@@ -166,7 +166,7 @@ auto_instrument(lens)  # patches Anthropic, OpenAI, LangChain
 
 |  | Langfuse | LangSmith | Opik | **FlowLens** |
 |---|:---:|:---:|:---:|:---:|
-| Open Source | ✅ | ❌ | ✅ | **✅** |
+| Open Source | ✅ | ❌ | ✅ | [MITNC-1.0](LICENSE) |
 | Causal DAG Analysis | — | — | — | **✅** |
 | Anti-Pattern Detection | — | — | — | **15+ configurable** |
 | Agent Team Monitoring | — | Partial | — | **Real-time + terminal** |
@@ -282,4 +282,4 @@ pip install flowlens && flowlens demo --dashboard
 
 ---
 
-[MIT](LICENSE) — Copyright (c) 2024-2026 FlowLens Contributors
+[MITNC-1.0](LICENSE) · Copyright (c) 2024-2026 FlowLens Contributors
